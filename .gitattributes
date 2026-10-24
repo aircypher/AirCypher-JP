@@ -1,0 +1,3 @@
+# SHA256SUMS.txt records the exact bytes of every file, so Git must store and
+# check out each file unchanged on every platform: no line-ending conversion.
+* -text

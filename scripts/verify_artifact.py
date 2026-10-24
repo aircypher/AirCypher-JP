@@ -85,9 +85,10 @@ FORBIDDEN_NAMES = {'.git', '.gitignore', '.env', '.DS_Store', '__pycache__',
                    '.pytest_cache', '.ipynb_checkpoints', 'Thumbs.db'}
 FORBIDDEN_SUFFIXES = {'.pyc', '.pyo', '.swp', '.orig', '.rej'}
 # Present only in a clone of the source repository, never in the archived
-# artifact: version-control metadata and documents kept current on the
-# repository. They are not covered by SHA256SUMS.txt.
-REPOSITORY_ONLY = {'.git', 'ACKNOWLEDGEMENTS.md', 'JAPAQ_KG_ACCESS.md'}
+# artifact: version-control metadata and settings (.gitattributes turns off
+# line-ending conversion) and documents kept current on the repository.
+# They are not covered by SHA256SUMS.txt.
+REPOSITORY_ONLY = {'.git', '.gitattributes', 'ACKNOWLEDGEMENTS.md', 'JAPAQ_KG_ACCESS.md'}
 
 problems: list[str] = []
 notes: list[str] = []

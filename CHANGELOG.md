@@ -39,9 +39,11 @@ is listed with its digest before and after in `provenance/changes_1_0_1.csv`.
   changed, and every audited value is unchanged; `external_audit/run_manifest.json` carries the refreshed digests
   of the two audit outputs whose explanatory text changed.
 - **Verifier.** `scripts/verify_artifact.py` checks for version 1.0.1 and
-  ignores version-control metadata and the two repository-only documents
-  (`ACKNOWLEDGEMENTS.md`, `JAPAQ_KG_ACCESS.md`) when run inside a clone of the
-  source repository. Every other check is unchanged.
+  ignores version-control metadata (`.git/`, `.gitattributes`) and the two
+  repository-only documents (`ACKNOWLEDGEMENTS.md`, `JAPAQ_KG_ACCESS.md`) when
+  run inside a clone of the source repository. The repository's
+  `.gitattributes` turns off line-ending conversion, so a clone on Windows
+  keeps the bytes that `SHA256SUMS.txt` records. Every other check is unchanged.
 - The environment records in `environment/` and `ENVIRONMENT.md` are unchanged
   from 1.0.0: no dependency or computation changed.
 

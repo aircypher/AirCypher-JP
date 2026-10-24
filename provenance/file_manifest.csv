@@ -1,5 +1,5 @@
 release_path,bytes,sha256,scientific_role
-CHANGELOG.md,7906,138b9b5dfe05c0e072fb4a05fa857bee61e285a9c36466feea510168fa382be5,release history
+CHANGELOG.md,8075,8f0fd82cf45e11b42d8d8a2350f09a67e84b75a5752583e3cf74ce2b3baf6115,release history
 CITATION.cff,2689,edbc9cf53bfeabfcaa136a3730c4a042fe4de4c8d90642b943ea9f8d388f38b6,machine-readable citation record
 CLAIMS_AND_EVIDENCE.md,8879,c6e224b7a14f3e6ee5205e72ab512f01d2c361d6362d2a6f72ac0b1a5898bbe7,the reader-facing claim-to-evidence map
 DATA_AVAILABILITY.md,4033,428030fd52f091c3e8277a7f24d7f024b5beb90d2638d097886efde0044e688c,"what is and is not redistributed, and why"
@@ -314,7 +314,7 @@ prompts/prompt_builders/naive_cot.py,1320,a58b30b525ac8ac97216e58f2af102da801a51
 prompts/prompt_builders/naive_few_shot.py,3718,9efbef9f83e3109b4e1e99f7336c69479f4fd954ef345038de1f631ed999de87,prompt construction for the evaluated configurations
 prompts/prompt_builders/schema_grounded.py,3372,1c4dbaa2ff6badba76cc89e719373377f93f2bebf29bd93963354486414e1dcc,prompt construction for the evaluated configurations
 provenance/benchmark_generation.md,20273,d740c15bf4ab0c2bf9c301edc6816ba6ae569c60750dd4eb964907bbccbc19fd,the exact implementation that produced every English question
-provenance/changes_1_0_1.csv,11838,e883d921cbc8b79957e75d277d48a375cf6ba13f1b190f8354c86b6d0a69fb0f,"every file added, changed or removed in 1.0.1, with digests before and after"
+provenance/changes_1_0_1.csv,11838,1c311822c642633b718280ab71963577436e3233e028324fc81b92b9a395daa7,"every file added, changed or removed in 1.0.1, with digests before and after"
 provenance/extractor_provenance.md,6635,2162831f5bd358d3b6ba0d29be1d76e5530a57d95a5996f5dd95664191a48b27,"which extractor produced the released matrix, and how that was established"
 provenance/headline_claims.csv,8705,0322a224a4155d29cc955693837f63453216f72ec4d21f54029eb1bebb6fdd60,"every headline claim, its evidence file, the command that recomputes it and the value that command must produce"
 provenance/matrix_provenance.md,7980,3c90bd1f0da956b90451fca1201d264f173e57c18886bcff4ffe51f63773e8ab,the resolved provenance of the neo4j_gemma3_27b / cot cell
@@ -356,5 +356,5 @@ scripts/reproduce_paper_results.py,4084,84f4042e09d02e91939f77c5a30e074d1db27ce7
 scripts/reproduce_reliability.py,7959,6b3f73fdd5384434598d222f157988188f9c8d31a95e4c5c7196c31618f760ea,Level A reproduction step
 scripts/reproduce_statistics.py,5432,368fa46ab07e5b7f7e6c946db2344d95f203eb0950962259a67db3b11cf987f2,Level A reproduction step
 scripts/score_predictions.py,4095,777ad19acff1a7dc857d0fee26bce7cef4b3d905da73de36e8dbb9f401aab863,Level A reproduction step
-scripts/verify_artifact.py,12599,78466735f09d028992b864119f900db09221ca6d5147b8ec64268b8b1c5900c8,release verification and reproduction entry point
+scripts/verify_artifact.py,12682,410b5eb4be4bb9dc629c3e6c98f77e2687ed5052d669e26a9b70a7f824e35afe,release verification and reproduction entry point
 scripts/verify_extractor_provenance.py,2192,f38e03c64c4d0720e1543ceedeadc15c2f564b3f1453d4b2de7bacdaa664fd22,Level A reproduction step
