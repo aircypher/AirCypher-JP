@@ -1,0 +1,79 @@
+schema_name: japan_five_pollutant_neo4j_schema
+
+node_labels:
+  Station:
+    description: Air quality monitoring station identity and metadata.
+    properties:
+      - sid
+      - stationname_en
+      - stationtype_en
+
+  Location:
+    description: Spatial metadata associated with a station.
+    properties:
+      - sid
+      - prefecture_en
+      - city_en
+      - street_en
+      - pincode
+      - lat
+      - lon
+
+  ObservationTime:
+    description: Temporal metadata for one observation record.
+    properties:
+      - tid
+      - obsdate
+      - year
+      - month
+      - month_name
+      - weekday_name
+      - dayType
+      - hour
+      - timeCategory
+      - season
+
+  ObservedPollutant:
+    description: >
+      Multi-pollutant observation row. A single row may contain any subset of:
+      PM2.5, SO2, NO, SPM, and OX, together with optional categorical level fields.
+    properties:
+      - tid
+      - pm25
+      - pm25_level
+      - so2
+      - so2_level
+      - no
+      - no_level
+      - spm
+      - spm_level
+      - ox
+      - ox_level
+
+relationships:
+  - type: LOCATED_AT
+    from: Station
+    to: Location
+    description: Links a station to its location.
+
+  - type: AT_LOCATION
+    from: ObservationTime
+    to: Location
+    description: Links an observation-time record to its location.
+
+  - type: OBSERVED_AT
+    from: ObservedPollutant
+    to: ObservationTime
+    description: Links a pollutant observation row to its observation time.
+
+  - type: RECORDED_BY
+    from: ObservedPollutant
+    to: Station
+    description: Links a pollutant observation row to the station that recorded it.
+
+constraints_and_shape:
+  notes:
+    - Station and Location are effectively one-to-one by shared sid.
+    - ObservationTime and ObservedPollutant are effectively one-to-one by shared tid.
+    - Each ObservedPollutant row may contain one or more pollutant values, not necessarily all five.
+    - Pollutant-specific queries must filter on the requested pollutant field explicitly.

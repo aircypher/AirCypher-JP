@@ -1,0 +1,7 @@
+{
+ "bootstrap_seed": 20260820,
+ "n_bootstrap": 10000,
+ "test": "exact McNemar (two-sided binomial on discordant pairs)",
+ "interval": "paired bootstrap, 95% percentile, items resampled with replacement",
+ "rows": 354
+}

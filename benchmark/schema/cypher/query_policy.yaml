@@ -1,0 +1,72 @@
+cypher_policy:
+  read_only_required: true
+
+allowed_labels:
+  - Station
+  - Location
+  - ObservationTime
+  - ObservedPollutant
+
+allowed_relationships:
+  - LOCATED_AT
+  - AT_LOCATION
+  - OBSERVED_AT
+  - RECORDED_BY
+
+allowed_properties:
+  Station:
+    - sid
+    - stationname_en
+    - stationtype_en
+  Location:
+    - sid
+    - prefecture_en
+    - city_en
+    - street_en
+    - pincode
+    - lat
+    - lon
+  ObservationTime:
+    - tid
+    - obsdate
+    - year
+    - month
+    - month_name
+    - weekday_name
+    - dayType
+    - hour
+    - timeCategory
+    - season
+  ObservedPollutant:
+    - tid
+    - pm25
+    - pm25_level
+    - so2
+    - so2_level
+    - no
+    - no_level
+    - spm
+    - spm_level
+    - ox
+    - ox_level
+
+forbidden_operations:
+  - CREATE
+  - MERGE
+  - SET
+  - DELETE
+  - DETACH DELETE
+  - REMOVE
+  - DROP
+  - CALL
+
+hard_rules:
+  - Never invent labels outside the allowed labels.
+  - Never invent relationships outside the allowed relationships.
+  - Never invent properties outside the allowed properties.
+  - Always use the pollutant explicitly requested by the user.
+  - For pollutant analytics, use pollutant-specific non-null and non-negative validity filters unless the user explicitly asks for raw anomalies.
+  - Do not directly convert unresolved user location text into final equality filters when ambiguity exists.
+  - Prefer city and prefecture aggregation; use street_en and pincode only when the user explicitly asks for address-level detail.
+  - Avoid returning unnecessary high-granularity fields when they are not required by the question.
+  - If the location resolver reports ambiguity, ask for clarification only when location is essential to the question.

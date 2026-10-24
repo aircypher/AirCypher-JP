@@ -1,0 +1,36 @@
+# PIPE-Cypher benchmark release — expected SHA-256 of every file this audit reads.
+#
+# Source : https://huggingface.co/datasets/suraj-ranganath/PIPE-Cypher-benchmarks
+# Pinned : a9ecdf6bed7e965b113b30b8b926cb46f2bac507   (refs/heads/main; the dataset
+#          has no tags, and a mutable branch snapshot is never used)
+# Recorded: 2026-08-20
+#
+# The twelve data-file digests below are identical to the ones the publisher
+# records in PIPE_CYPHER_HF_MANIFEST.json in the same revision, and the six
+# finbench_snb_full_qwen9b digests are additionally identical to those committed
+# upstream at
+#   github.com/suraj-ranganath/PIPE-Cypher, branch develop,
+#   experiments/snapshots/20260604_review_remediation/manifest.json
+# which is what ties this release to the paper's own evidence manifest.
+#
+# Paths are relative to the external/ directory. Verified with `sha256sum -c`.
+2d745a970b3c2f8d647fff75e7144fcad5ad60d01c0df5e4795363d8490ac0cf  hf_pipecypher-benchmarks/finbench_snb_full_qwen9b/all.jsonl
+6e3958d87ea544495d025841d05b0e34795361336b7fab1f59bfc6caea80883c  hf_pipecypher-benchmarks/finbench_snb_full_qwen9b/train.jsonl
+89a8973e5918f4c8a9a654675c6382dcbf8f25401f4272ea6b317a66fc3b6a9a  hf_pipecypher-benchmarks/finbench_snb_full_qwen9b/dev.jsonl
+46ee19ef069ece7dd287a7eb2f06781ecd6711f6a2f5afb437d37a3494407f61  hf_pipecypher-benchmarks/finbench_snb_full_qwen9b/test.jsonl
+35e35eb27a902662f4c1421a5466a2a71ab7a7f257e52ddb313e2a2b45ff0dc6  hf_pipecypher-benchmarks/finbench_snb_full_qwen9b/stats.json
+e87a9f6da4e56c3e397d5f97fd056aa350bda1ad4316ea1a4edaac28d4dd1285  hf_pipecypher-benchmarks/finbench_snb_full_qwen9b/manifest.json
+cb51a61f7dbe9c9512e0298bf36b826cf4a59b9182c26cf0c3c7b6a1f6cb9cb0  hf_pipecypher-benchmarks/icij_offshoreleaks_target100/all.jsonl
+f2b8622874fb71fca9cd883bbb09dbd84bb21f9c5da8fd69d75e6a11c415d0ac  hf_pipecypher-benchmarks/icij_offshoreleaks_target100/train.jsonl
+bb2a516e74235ad8e1b40b61f659e66cc4c31323e23452560b6bca68023d60b2  hf_pipecypher-benchmarks/icij_offshoreleaks_target100/dev.jsonl
+da3a29558c2f6805c0ca47ea5010a47dc613c22b61e9b5168360501f50343abd  hf_pipecypher-benchmarks/icij_offshoreleaks_target100/test.jsonl
+bf11da486241b2c4cae9a89764e49464c5dd16cfcc69887c06309e82d587e1f8  hf_pipecypher-benchmarks/icij_offshoreleaks_target100/stats.json
+bc373f7766a5201ad2087beaf0ba3abdf1be71c982c15b17d9a52635fc5d650d  hf_pipecypher-benchmarks/icij_offshoreleaks_target100/manifest.json
+3769672e68a73c733826dfeec50e77b5e773a4596cda4c03c17709c1f59d91e0  hf_pipecypher-benchmarks/PIPE_CYPHER_HF_MANIFEST.json
+30baf1409bbfd9dc54908ef11f8505b7d0095608f98514a9117799d6b62b374c  hf_pipecypher-benchmarks/README.md
+#
+# Note on README.md: the served card is the publisher manifest's README plus the
+# 41-byte YAML front-matter block Hugging Face requires on a dataset card, so its
+# digest (30baf140...) differs from the one inside PIPE_CYPHER_HF_MANIFEST.json
+# (f035e35d..., 1710 bytes). The digest pinned here is the served file. No data
+# file is affected; the discrepancy is recorded rather than resolved silently.

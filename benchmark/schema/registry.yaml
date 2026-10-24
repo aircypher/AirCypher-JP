@@ -1,0 +1,58 @@
+name: japan_air_pollution_dkb
+version: pm25_japan_dkb_v2.0_five_pollutant
+description: >
+  Modular domain knowledge base for NL-to-Cypher generation over the Japan
+  five-pollutant Neo4j knowledge graph. The graph contains Station, Location,
+  ObservationTime, and ObservedPollutant nodes. ObservedPollutant stores
+  sparse values for PM2.5, SO2, NO, SPM, and OX together with optional
+  categorical level fields.
+
+components:
+  schema:
+    - schema/schema_contract.yaml
+    - schema/join_paths.yaml
+    - schema/location_resolution.yaml
+  domain:
+    - domain/pollutant_rules.yaml
+    - domain/value_rules.yaml
+    - domain/time_rules.yaml
+    - domain/synonyms.yaml
+  cypher:
+    - cypher/query_policy.yaml
+    - cypher/templates.yaml
+    - cypher/examples.yaml
+  prompts:
+    - prompts/dkb_system_prompt.md
+    - prompts/rag_query_prompt.md
+    - prompts/answer_prompt.md
+
+database_facts:
+  station_nodes: 1806
+  location_nodes: 1806
+  observation_time_nodes: 110352808
+  observed_pollutant_nodes: 110352808
+  located_at_rels: 1806
+  at_location_rels: 110352808
+  observed_at_rels: 110352808
+  recorded_by_rels: 110352808
+
+pollutant_non_null_counts:
+  pm25: 68155364
+  so2: 55306068
+  no: 95305023
+  spm: 98272274
+  ox: 73546729
+
+negative_value_counts:
+  pm25: 930487
+  so2: 60756
+  no: 71136
+  spm: 96544
+  ox: 11771
+
+value_present_level_missing_counts:
+  pm25: 930487
+  so2: 60756
+  no: 71136
+  spm: 96544
+  ox: 11771

@@ -1,0 +1,40 @@
+AirCypher artifact 1.0.0 — reference environment
+================================================
+
+The machine the released analysis ran on. None of this is required to
+reproduce Level A, which runs on any ordinary CPU machine with Python
+3.10 or newer; see ENVIRONMENT.md.
+
+python                 3.12.11
+operating system       Ubuntu 24.04.3 LTS
+libc                   glibc 2.39
+architecture           x86_64
+
+Level A requirements
+--------------------
+cpu                    any; single-threaded throughout
+ram                    about 4 GB comfortable, under 2 GB peak
+disk beyond the extracted artifact   about 1.5 GB
+gpu                    none
+network                none
+database               none
+model api              none
+expected runtime       about 6-12 minutes
+
+Original inference, Level C only
+--------------------------------
+open-weight serving    Ollama, NVIDIA GPUs, one 48 GB device per model
+                       for most cells
+context window         131072, with a documented VRAM-driven override to
+                       16384 for llama31_70b, phi3_mini and
+                       deepseek_coder_v2
+closed model           Anthropic API, model identifier claude-sonnet-5,
+                       no sampling parameters passed
+graph                  Neo4j, single instance, 120 s server-side query
+                       timeout
+
+External audit
+--------------
+The machine, interpreter and dependency versions of the external audit
+run, together with the SHA-256 of every result file it produced, are in
+external_audit/run_manifest.json.

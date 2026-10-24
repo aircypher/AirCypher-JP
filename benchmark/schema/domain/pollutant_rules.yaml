@@ -1,0 +1,81 @@
+pollutants:
+  pm25:
+    value_property: ObservedPollutant.pm25
+    level_property: ObservedPollutant.pm25_level
+    unit: "µg/m³"
+    non_null_required_for_value_queries: true
+    valid_physical_rule: p.pm25 IS NOT NULL AND p.pm25 >= 0
+    threshold_policy: use_thresholds
+    # Source: MOE EQS / MOE Air Quality Standards, https://www.env.go.jp/en/air/aq/aq.html
+    thresholds:
+      Safe:              "p.pm25 >= 0 AND p.pm25 <= 15"
+      Moderate:          "p.pm25 > 15 AND p.pm25 <= 35"
+      Slightly Unhealthy: "p.pm25 > 35 AND p.pm25 <= 70"
+      Unhealthy:         "p.pm25 > 70 AND p.pm25 <= 150"
+      Very Unhealthy:    "p.pm25 > 150"
+
+  so2:
+    value_property: ObservedPollutant.so2
+    level_property: ObservedPollutant.so2_level
+    unit: "ppm"
+    non_null_required_for_value_queries: true
+    valid_physical_rule: p.so2 IS NOT NULL AND p.so2 >= 0
+    threshold_policy: use_thresholds_when_filled_else_fallback_to_stored_level
+    # Source: MOE EQS / MOE Air Quality Standards, https://www.env.go.jp/en/air/aq/aq.html
+    thresholds:
+      Safe:              "p.so2 >= 0 AND p.so2 <= 0.04"
+      Moderate:          "p.so2 > 0.04 AND p.so2 <= 0.10"
+      Slightly Unhealthy: "p.so2 > 0.10 AND p.so2 <= 0.20"
+      Unhealthy:         "p.so2 > 0.20 AND p.so2 <= 0.50"
+      Very Unhealthy:    "p.so2 > 0.50"
+
+  no:
+    value_property: ObservedPollutant.no
+    level_property: ObservedPollutant.no_level
+    unit: "ppm"
+    non_null_required_for_value_queries: true
+    valid_physical_rule: p.no IS NOT NULL AND p.no >= 0
+    threshold_policy: use_thresholds_when_filled_else_fallback_to_stored_level
+    # Source: MOE EQS proxy via NO2 zone boundaries, https://www.env.go.jp/en/air/aq/aq.html
+    thresholds:
+      Safe:              "p.no >= 0 AND p.no <= 0.04"
+      Moderate:          "p.no > 0.04 AND p.no <= 0.06"
+      Slightly Unhealthy: "p.no > 0.06 AND p.no <= 0.12"
+      Unhealthy:         "p.no > 0.12 AND p.no <= 0.20"
+      Very Unhealthy:    "p.no > 0.20"
+
+  spm:
+    value_property: ObservedPollutant.spm
+    level_property: ObservedPollutant.spm_level
+    unit: "mg/m³"
+    non_null_required_for_value_queries: true
+    valid_physical_rule: p.spm IS NOT NULL AND p.spm >= 0
+    threshold_policy: use_thresholds_when_filled_else_fallback_to_stored_level
+    # Source: MOE EQS / MOE Air Quality Standards, https://www.env.go.jp/en/air/aq/aq.html
+    thresholds:
+      Safe:              "p.spm >= 0 AND p.spm <= 0.10"
+      Moderate:          "p.spm > 0.10 AND p.spm <= 0.20"
+      Slightly Unhealthy: "p.spm > 0.20 AND p.spm <= 0.30"
+      Unhealthy:         "p.spm > 0.30 AND p.spm <= 0.50"
+      Very Unhealthy:    "p.spm > 0.50"
+
+  ox:
+    value_property: ObservedPollutant.ox
+    level_property: ObservedPollutant.ox_level
+    unit: "ppm"
+    non_null_required_for_value_queries: true
+    valid_physical_rule: p.ox IS NOT NULL AND p.ox >= 0
+    threshold_policy: use_thresholds_when_filled_else_fallback_to_stored_level
+    # Source: MOE EQS / MOE Air Quality Standards, https://www.env.go.jp/en/air/aq/aq.html
+    thresholds:
+      Safe:              "p.ox >= 0 AND p.ox <= 0.06"
+      Moderate:          "p.ox > 0.06 AND p.ox <= 0.10"
+      Slightly Unhealthy: "p.ox > 0.10 AND p.ox <= 0.15"
+      Unhealthy:         "p.ox > 0.15 AND p.ox <= 0.20"
+      Very Unhealthy:    "p.ox > 0.20"
+
+category_policy:
+  - For PM2.5, use threshold rules directly for semantic category questions.
+  - For SO2, NO, SPM, and OX, use threshold rules now that all thresholds are filled from MOE EQS.
+  - Use stored *_level fields only when the user explicitly asks for stored labels or stored label counts.
+  - Hazardous appears in stored level fields for SO2, NO, SPM, and OX; it is not a threshold category.

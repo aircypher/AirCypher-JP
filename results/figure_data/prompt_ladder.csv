@@ -1,0 +1,7 @@
+configuration,open_weight_mean_execution_accuracy_pct
+schema_grounded,18.205
+few_shot,27.068
+dkb,25.873
+cot,23.757
+naive_few_shot,24.622
+naive_cot,9.205

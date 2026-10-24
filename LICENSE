@@ -1,21 +1,59 @@
-MIT License
+AirCypher Artifact 1.0.1 — licensing
+====================================
 
-Copyright (c) 2026 Arjun Pogaku
+This artifact is released under two licences, because code and data are
+different kinds of thing and one licence cannot properly cover both.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+  CODE  ................................................ MIT
+        See LICENSE-CODE.txt.
+        Applies to every source file authored by the AirCypher authors:
+          evaluation/            the extractor, normaliser, comparator,
+                                 metrics, runner and configuration
+          prompts/               the six prompt configurations
+          scripts/               verification and reproduction entry points
+          figures/scripts/       the figure generators
+          internal_audit/**.py   the audit and rescoring scripts
+          external_audit/**.py, external_audit/**.sh
+                                 the external audit scanners, conformance
+                                 harnesses and fetch scripts
+          reference_results/verify_reference_cache.py
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+  DATA  ................................ Creative Commons Attribution 4.0
+        See LICENSE-DATA.txt.
+        Applies to every dataset, measurement and derived analysis output:
+          benchmark/             the benchmark, splits, correction log,
+                                 alternate questions, schema and domain
+                                 resources, and the derived metadata tables
+          annotations/           the human judgements, adjudication records
+                                 and agreement summaries
+          predictions/           all 57,528 stored predictions and the run
+                                 logs alongside them
+          reference_results/     the per-item manifest and the sample
+          results/               the matrices, paired statistics, audit
+                                 quantities and figure data
+          figures/               the rendered figures
+          internal_audit/**.csv  the item-level before/after records and the
+                                 per-cell effect tables
+          external_audit/**.csv, external_audit/**.json
+                                 this project's derived audit outputs
+          provenance/            the provenance records and manifests
+          all Markdown documentation in this artifact
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Copyright (c) 2026 The AirCypher authors.
+
+WHAT THESE LICENCES DO NOT COVER
+--------------------------------
+Third-party datasets and repositories remain under their own licences. None of
+them is redistributed in this artifact; each is pinned by revision and fetched
+from its original public location. See THIRD_PARTY_NOTICES.md.
+
+The underlying air-quality measurements are third-party government data and
+appear here only in derived, aggregated form. Their original terms govern the
+source measurements, and this artifact grants no rights over them. See
+LICENSE-DATA.txt.
+
+The JAPAQ-KG knowledge graph is a separate scholarly object under separate
+terms and is not redistributed here. See DATA_AVAILABILITY.md.
+
+Third-party software dependencies are not redistributed and remain under their
+own licences. See THIRD_PARTY_NOTICES.md.

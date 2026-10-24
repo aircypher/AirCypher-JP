@@ -1,0 +1,76 @@
+location_fields:
+  prefecture_field: Location.prefecture_en
+  city_field: Location.city_en
+  street_field: Location.street_en
+
+database_facts:
+  prefecture_pattern: Canonical values are plain names like "Fukushima", "Aichi", "Tokyo". NO "Prefecture" suffix in the database.
+  prefecture_suffix_present_in_db: false
+  city_pattern: City values are plain names like "Fukushima", "Tokyo", "Koriyama", "Aizuwakamatsu".
+  city_suffix_present_in_db: false
+  street_quality: street_en is noisy and should be used only for explicit street/address queries.
+
+known_ambiguous_or_sensitive_cases:
+  - token: Fukushima
+    issue: May refer to Fukushima Prefecture or Fukushima city.
+  - token: Ibaraki
+    issue: Appears as an ambiguous city token and also resembles a prefecture-like user reference.
+  - token: Ichinomiya
+    issue: Appears across multiple prefectures.
+  - token: Izumi
+    issue: Appears across multiple prefectures.
+  - token: Kashima
+    issue: Appears across multiple prefectures.
+  - token: Kawagoe
+    issue: Appears across multiple prefectures.
+  - token: Koga
+    issue: Appears across multiple prefectures.
+  - token: Miyoshi
+    issue: Appears across multiple prefectures.
+  - token: Naka
+    issue: Appears across multiple prefectures.
+  - token: Ono
+    issue: Appears across multiple prefectures.
+  - token: Ozu
+    issue: Appears across multiple prefectures.
+  - token: Sakai
+    issue: Appears across multiple prefectures.
+  - token: Shiroishi
+    issue: Appears across multiple prefectures.
+  - token: Tomioka
+    issue: Appears across multiple prefectures.
+  - token: Tsushima
+    issue: Appears across multiple prefectures.
+  - token: Yamagata
+    issue: Appears across multiple prefectures and also resembles a prefecture-like user reference.
+
+normalization_rules:
+  - Trim leading and trailing spaces.
+  - Collapse repeated internal spaces.
+  - Lowercase for candidate matching logic.
+  - Strip user suffix tokens like "city" and "prefecture" during normalization only.
+  - Treat hyphen and no-hyphen variants as equivalent during candidate matching.
+  - Preserve canonical stored values in final Cypher.
+
+resolution_priority:
+  - If user explicitly says prefecture, resolve against prefecture_en first.
+  - If user explicitly says city, resolve against city_en first.
+  - If user explicitly says street or address, resolve against street_en.
+  - If user gives a bare token, search both prefecture_en and city_en.
+  - If more than one plausible candidate exists, do not guess.
+
+candidate_query_pref_city: |
+  MATCH (l:Location)
+  WHERE toLower(replace(coalesce(l.prefecture_en,''),'-','')) CONTAINS $term
+     OR toLower(replace(coalesce(l.city_en,''),'-','')) CONTAINS $term
+  RETURN DISTINCT l.prefecture_en AS prefecture_en, l.city_en AS city_en
+  ORDER BY prefecture_en, city_en
+  LIMIT 20
+
+candidate_query_street: |
+  MATCH (l:Location)
+  WHERE l.street_en IS NOT NULL
+    AND toLower(replace(coalesce(l.street_en,''),'-','')) CONTAINS $term
+  RETURN DISTINCT l.prefecture_en AS prefecture_en, l.city_en AS city_en, l.street_en AS street_en
+  ORDER BY prefecture_en, city_en, street_en
+  LIMIT 20

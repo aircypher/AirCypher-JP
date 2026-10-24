@@ -1,0 +1,25 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 The AirCypher authors
+
+The benchmark question/query pairs, gold result caches, human-annotation
+verdicts, frozen model predictions and derived analysis outputs in this
+artifact are licensed under CC BY 4.0.
+
+    https://creativecommons.org/licenses/by/4.0/
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the licence, and
+indicate if changes were made.
+
+-----------------------------------------------------------------------------
+UPSTREAM SOURCE DATA -- NOT COVERED BY THIS LICENCE
+-----------------------------------------------------------------------------
+The underlying air-quality measurements are third-party government data and are
+redistributed here only in derived, aggregated form (gold query result sets):
+
+  * Japan  -- national and prefectural ambient air-quality monitoring data.
+
+Their original terms govern the source measurements. This artifact grants no
+rights over them. Users redistributing the raw measurements must consult the
+originating agencies' terms directly.

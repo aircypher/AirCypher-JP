@@ -1,0 +1,43 @@
+time_properties:
+  - ObservationTime.obsdate
+  - ObservationTime.year
+  - ObservationTime.month
+  - ObservationTime.month_name
+  - ObservationTime.weekday_name
+  - ObservationTime.dayType
+  - ObservationTime.hour
+  - ObservationTime.timeCategory
+  - ObservationTime.season
+
+stored_values:
+  dayType:
+    - Weekday
+    - Weekend
+
+  timeCategory:
+    - Early Morning
+    - Morning
+    - Afternoon
+    - Evening
+    - Night
+
+  season:
+    - Spring
+    - Summer
+    - Autumn
+    - Winter
+
+time_category_semantics:
+  Early Morning: "hour in [5,6,7,8]"
+  Morning: "hour in [9,10,11]"
+  Afternoon: "hour in [12,13,14,15,16]"
+  Evening: "hour in [17,18,19,20]"
+  Night: "hour in [21,22,23,0,1,2,3,4]"
+
+usage_rules:
+  - Use ObservationTime.year for year filters.
+  - Use ObservationTime.month for numeric month filters.
+  - Use ObservationTime.month_name only if the user explicitly refers to month names.
+  - Use ObservationTime.dayType for weekday/weekend filters.
+  - Use ObservationTime.timeCategory for coarse day-part filters.
+  - Use ObservationTime.season for seasonal filters.

@@ -1,0 +1,234 @@
+{
+  "generated_at": "2026-08-20T10:15:12.606730+00:00",
+  "environment": {
+    "os": "Linux 6.8.0-124-generic",
+    "os_full": "Linux-6.8.0-124-generic-x86_64-with-glibc2.39",
+    "distribution": "Ubuntu 24.04.3 LTS",
+    "machine": "x86_64",
+    "cpu_count": 128,
+    "python_version": "3.12.11",
+    "python_executable": "/opt/miniforge3/bin/python3",
+    "git_version": "git version 2.43.0",
+    "docker_version": "Docker version 29.1.2, build 890dcca"
+  },
+  "dependency_versions": {
+    "pandas": "2.2.2",
+    "pyarrow": "20.0.0",
+    "numpy": "1.26.4",
+    "neo4j": "6.0.2",
+    "pydantic": "2.11.9",
+    "huggingface_hub": "0.36.2",
+    "datasets": "3.6.0",
+    "pytest": "8.4.2"
+  },
+  "artifacts": [
+    {
+      "key": "neo4j_labs_text2cypher_repo",
+      "role": "official neo4j-labs repository: dataset generation notebooks/CSVs and the only evaluation code Neo4j Labs publishes in this repo",
+      "kind": "git",
+      "url": "https://github.com/neo4j-labs/text2cypher",
+      "local_path": "external/text2cypher",
+      "revision": "9d84a99596018178aaa876253fe5ebd29d69405c",
+      "status": "OK"
+    },
+    {
+      "key": "neo4j_text2cypher_2024v1",
+      "role": "the released Neo4j-Text2Cypher (2024) benchmark itself; the GitHub repository above does NOT contain it",
+      "kind": "huggingface_dataset",
+      "url": "https://huggingface.co/datasets/neo4j/text2cypher-2024v1",
+      "local_path": "external/hf_text2cypher-2024v1",
+      "revision": "d9f15541ab2f99a0f54797a0109b50663554f512",
+      "status": "OK"
+    },
+    {
+      "key": "neo4j_text2cypher_2025v1",
+      "role": "successor release, audited only as a version-sensitivity check for the Phase 1 reproduction discrepancy; not part of the headline table",
+      "kind": "huggingface_dataset",
+      "url": "https://huggingface.co/datasets/neo4j/text2cypher-2025v1",
+      "local_path": "external/hf_text2cypher-2025v1",
+      "revision": "d88b8a7d477c8c1809218f6c566bd31f1ad1e504",
+      "status": "OK"
+    },
+    {
+      "key": "spcql",
+      "role": "official repository referenced by the CIKM 2022 SpCQL paper",
+      "kind": "git",
+      "url": "https://github.com/Guoaibo/Text-to-CQL",
+      "local_path": "external/Text-to-CQL",
+      "revision": "302267dd604ae7a505e5d548bdeda01ba49c4734",
+      "status": "OK",
+      "note": "dataset.zip unpacked to external/Text-to-CQL_dataset/ (read-only copy; the repository itself is unmodified)"
+    },
+    {
+      "key": "spcql_neo4j_database",
+      "role": "the Neo4j database SpCQL queries run against",
+      "kind": "baidu_pan_link",
+      "url": "https://pan.baidu.com/s/1aqMZFMOOpiB1GWUo5-I7xQ?pwd=b6ix",
+      "local_path": null,
+      "revision": null,
+      "status": "NOT_RETRIEVED",
+      "note": "Distributed only through a Baidu Pan share, which requires a Baidu account and client. Not retrieved. No execution-based check of SpCQL is therefore possible in this study."
+    },
+    {
+      "key": "mind_the_query",
+      "role": "official artifact of 'Mind the Query' (EMNLP 2025 Industry Track). Verified author-provided: the URL is footnote 1 on page 1 of the published paper (aclanthology.org/2025.emnlp-industry.133.pdf)",
+      "kind": "git",
+      "url": "https://github.com/endeavorXx/Mind-the-Query",
+      "local_path": "external/Mind-the-Query",
+      "revision": "ec4054a1b7df7e6310efa95c56bb6e7cebc4d161",
+      "status": "OK",
+      "artifact_verification": "ARTIFACT_VERIFIED"
+    },
+    {
+      "key": "mind_the_query_paper",
+      "role": "published paper, used to verify the artifact link and the stated metric",
+      "kind": "pdf",
+      "url": "https://aclanthology.org/2025.emnlp-industry.133.pdf",
+      "local_path": "external/mindthequery.pdf",
+      "revision": null,
+      "status": "OK"
+    },
+    {
+      "key": "cypherbench_repo",
+      "role": "official megagonlabs repository: evaluator, metrics, deployment tooling",
+      "kind": "git",
+      "url": "https://github.com/megagonlabs/cypherbench",
+      "local_path": "external/cypherbench",
+      "revision": "94605181d12d9bc837f737a37b9d46471c2f3eff",
+      "status": "OK"
+    },
+    {
+      "key": "cypherbench_data",
+      "role": "CypherBench train/test tasks and the 11 property graphs",
+      "kind": "huggingface_dataset",
+      "url": "https://huggingface.co/datasets/megagonlabs/cypherbench",
+      "local_path": "external/hf_cypherbench",
+      "revision": "efdfde14c04fe174b4960544c1b1001530e2a178",
+      "status": "OK"
+    },
+    {
+      "key": "pipecypher_repo",
+      "role": "official repository of PIPE-Cypher (arXiv:2606.08481): pipeline, evaluator, loaders, and the reproduction documentation that links the benchmark release",
+      "kind": "git",
+      "url": "https://github.com/suraj-ranganath/PIPE-Cypher",
+      "local_path": "external/PIPE-Cypher",
+      "revision": "0f127208746eb1035d95803348cc5cde36d47d7e",
+      "status": "OK",
+      "artifact_verification": "ARTIFACT_VERIFIED",
+      "note": "No tags and no releases exist. Public branches at the audit date: main 0f127208746eb1035d95803348cc5cde36d47d7e, develop c2bdb71781a4bfa64604385d2ec2e078e209d103, anonymous-acl-submission bd8ba76ffa08ab507cc6d594589f5c5155d1efef. pyproject.toml declares MIT; no LICENSE file is present at the audited commit."
+    },
+    {
+      "key": "pipecypher_benchmarks",
+      "role": "the released PIPE-Cypher benchmark: the 3,000-item finbench_snb_full_qwen9b main export scanned in the five-resource table, plus the 800-item icij_offshoreleaks_target100 onboarding export reported separately",
+      "kind": "huggingface_dataset",
+      "url": "https://huggingface.co/datasets/suraj-ranganath/PIPE-Cypher-benchmarks",
+      "local_path": "external/hf_pipecypher-benchmarks",
+      "revision": "a9ecdf6bed7e965b113b30b8b926cb46f2bac507",
+      "status": "OK",
+      "artifact_verification": "ARTIFACT_VERIFIED",
+      "note": "Pinned by commit, never by the mutable main branch. Every downloaded file is verified twice by scripts/fetch_artifacts.sh: against scripts/pipecypher_files.sha256 and against the publisher manifest PIPE_CYPHER_HF_MANIFEST.json shipped in the same revision. The six finbench_snb_full_qwen9b digests also match the upstream evidence manifest committed at develop:experiments/snapshots/20260604_review_remediation/manifest.json, which is what ties this release to the paper's own experiment record. Dataset card licence: MIT."
+    }
+  ],
+  "download_or_access_failures": [
+    {
+      "artifact": "spcql_neo4j_database",
+      "reason": "Baidu Pan distribution; not retrievable non-interactively",
+      "impact": "no execution-based evidence for SpCQL"
+    },
+    {
+      "artifact": "neo4j_text2cypher_2024v1 evaluation code",
+      "reason": "none published; the dataset card links no evaluation repository and arXiv:2412.10064 reports Google-BLEU and Exact Match rather than an execution metric",
+      "impact": "Phases 2-4 record NOT_AVAILABLE for this benchmark"
+    },
+    {
+      "artifact": "mind_the_query evaluation code",
+      "reason": "the artifact contains dataset generation, validation and consolidation code only",
+      "impact": "Phases 2-4 record NOT_AVAILABLE / UNKNOWN for this benchmark"
+    },
+    {
+      "artifact": "PIPE-Cypher graph snapshots (FinBench, SNB, ICIJ Offshore Leaks)",
+      "reason": "no frozen author-published database snapshot exists; the graphs are rebuilt from third-party sources whose identity is not pinned end-to-end (the LDBC clones carry no commit pin, FinBench is regenerated by the datagen script, and the ICIJ CSV URL resolves to full-oldb.LATEST.zip)",
+      "impact": "execution validation is PARTIAL and was deliberately not attempted; PIPE-Cypher evidence is static structure plus comparator/extractor conformance only"
+    }
+  ],
+  "no_upstream_repository_was_modified": true,
+  "llm_used_for_classification": false,
+  "result_file_checksums": {
+    "results/order_limit_audit.csv": {
+      "sha256": "a214d5b5dcd8eea4cf224f7bedcedbb1a98fc1fd813b6c0c3ebda48da7db7780",
+      "bytes": 1414
+    },
+    "results/order_limit_audit_variants.csv": {
+      "sha256": "80e65bfd27cae803d7816c18406e1aea5547c0c1b40ad05ce41ddf74ccca12e6",
+      "bytes": 3767
+    },
+    "results/evaluator_source_audit.csv": {
+      "sha256": "1c9061e24f0d59d14f297bb72e548bd16419c11ab5d63a616a9666339ad24f1e",
+      "bytes": 4156
+    },
+    "results/comparator_conformance.csv": {
+      "sha256": "1f1a89cc2c560afce49535fd8a5722795b59c439319425f8e5abc930335f0c67",
+      "bytes": 21410
+    },
+    "results/extractor_conformance.csv": {
+      "sha256": "246a9325a5b7e1fc1b99cf4e2daaf2c6368c115715655e5f382e8895d136985e",
+      "bytes": 21335
+    },
+    "results/reproduction_notes.md": {
+      "sha256": "d5ff69406ae2c9277ba9848ef1b215cc507872abf0248cf8bde38c8fc3fa99a3",
+      "bytes": 6612
+    },
+    "evidence/evaluator_evidence.json": {
+      "sha256": "d1a8d3eaa91ed680946a00c8b0c63a99a71c53f621cc28c1f9c8099c1d9e36c8",
+      "bytes": 27541
+    },
+    "results/execution_validation.csv": {
+      "sha256": "827bf22911b308e1e691dc7d8db71382fef05b1a1e45ff92ec44885cb2a243d1",
+      "bytes": 127380
+    },
+    "results/execution_validation_diagnostics.json": {
+      "sha256": "642ab083429375cda0318dab53eaf10a06a94bf171dd4f671cfcd068ed174217",
+      "bytes": 52024
+    },
+    "results/execution_validation_summary.md": {
+      "sha256": "c987fe0c3cccd5ffc60947ffe29c57ea1232e99a38359b6f6b0deeb0bdcd551a",
+      "bytes": 6238
+    },
+    "results/pipecypher/order_limit_summary.csv": {
+      "sha256": "0ec8fde7dced63c6a995d31237483de7619ec28c4af6ceda98041a23d3bd91c0",
+      "bytes": 3518
+    },
+    "results/pipecypher/order_limit_by_split.csv": {
+      "sha256": "f5b279faf0772703de1aeda6405cd5f505b288f0b58d4f5e8dd1ca26e8d49faf",
+      "bytes": 1163
+    },
+    "results/pipecypher/order_limit_by_graph.csv": {
+      "sha256": "98a9822b2cf22273d2a123ea57e3f5ea29f7e3a12b7b7b88ba8b79c2cf115360",
+      "bytes": 707
+    },
+    "results/pipecypher/order_limit_items_derived.csv": {
+      "sha256": "51e1b02cae2f86e32b96f8e0e2bc2a2e377ede9d5e0bf828db6a8b3fb15733a3",
+      "bytes": 344856
+    },
+    "results/pipecypher/detector_warnings.csv": {
+      "sha256": "114b2a3d6733715f202f804557c80ff984cfe1a352259a6a519b9795515d0338",
+      "bytes": 46
+    },
+    "results/pipecypher/comparator_conformance.csv": {
+      "sha256": "3867410fb6f2124e468cd80ff95fed3563cb3a6983e1c1d005bf04aa820ea398",
+      "bytes": 2538
+    },
+    "results/pipecypher/extractor_conformance.csv": {
+      "sha256": "84801dc4afe0da924ae5e481af1bc852ce628ac19ae01a93517e501bb1bf6fd9",
+      "bytes": 4100
+    },
+    "scripts/pipecypher_files.sha256": {
+      "sha256": "db7df200a828619e87bd7f0902eaaa5253ca804ef98de46780ae3410b0e53dbe",
+      "bytes": 3053
+    },
+    "results/order_limit_items_derived.csv": {
+      "sha256": "4762179c9f2a8203489294c2cbb886863eea472a7dfc80ee451b229d8d3121d5",
+      "bytes": 1849990
+    }
+  }
+}

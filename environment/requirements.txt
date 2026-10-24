@@ -1,0 +1,29 @@
+# Versions are those the audit and analysis actually ran under; recorded in
+# external_audit/run_manifest.json (Python 3.12.11, Ubuntu 24.04.3, glibc 2.39).
+#
+# Everything in scripts/reproduce_paper_results.py runs with these alone -- no graph,
+# no model, no network.
+
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.12.0
+matplotlib>=3.8,<4
+pyyaml>=6.0
+
+# Inter-rater reliability. scripts/reproduce_reliability.py validates its own
+# implementations against analytic fixtures first and uses irrCAC only as an
+# independent cross-check; without it the script still runs and says so.
+irrCAC==0.4.4
+
+# Offline external-audit regression suite, which is Level A step 9.
+pytest==8.4.2
+
+# --- only needed beyond Level A ----------------------------------------------
+# re-running a (model, config) cell against the graph:
+#   neo4j==6.0.2
+#   anthropic>=0.40          # claude_sonnet_5 only
+#   python-dotenv>=1.0
+# re-running the external audit (external_audit/scripts/run_all.sh):
+#   pyarrow==20.0.0
+#   huggingface_hub==0.36.2
+#   datasets==3.6.0
