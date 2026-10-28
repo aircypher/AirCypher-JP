@@ -1,14 +1,14 @@
 # Release notes
 
-This file records how version 1.0.0 was assembled. The changes made in
-version 1.0.1 are listed in `CHANGELOG.md` and, file by file with digests,
-in `provenance/changes_1_0_1.csv`.
+This file records how the review copy (internal build 1.0.0) was assembled.
+The changes made for public release 1.0 are listed in `CHANGELOG.md` and,
+file by file with digests, in `provenance/changes_review_to_1_0.csv`.
 
 How this artifact was assembled, what was left out, and why.
 
 | | |
 |---|---|
-| artifact version | 1.0.0 |
+| artifact version | review copy (internal build 1.0.0) |
 | built | 2026-08-20 |
 | built from | the AirCypher working repository at commit `9b7d2ec9e479d31edf88397e8f8a5c0c1688c44c`, clean tree |
 | built by | a build script that reads the working repository and writes only into a separate staging tree; the working repository was never modified |
@@ -219,7 +219,7 @@ rebuilt over this final metadata before archive creation.
 ## 6. Privacy
 
 - Human annotators appear only under pseudonymous IDs (role codes in
-  1.0.0). No name, institutional
+  the review copy). No name, institutional
   identifier, credential or contact detail is present. The annotation
   application is released without its data directory, which held per-user
   progress files and an assignments file with plaintext credentials.

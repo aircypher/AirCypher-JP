@@ -3,12 +3,23 @@
 All notable changes to the AirCypher artifact. Versions follow semantic
 versioning, where a change to any scientific value is a major version change.
 
-## 1.0.1
+## 1.0
 
-Metadata, labelling and scope release. **No scientific value changed**: every
-verdict, prediction, score, statistic and figure is identical to 1.0.0, and
-Level A reproduces the same 117 headline checks. Every changed or removed file
-is listed with its digest before and after in `provenance/changes_1_0_1.csv`.
+First public release, accompanying the accepted IEEE BigData 2026 paper. It
+was prepared from the anonymous copy given to reviewers (internal build
+1.0.0, never publicly released). **No scientific value changed**: every
+verdict, prediction, score, statistic and figure is identical to the review
+copy, and Level A reproduces the same 117 headline checks. Every changed or
+removed file is listed with its digest before and after in
+`provenance/changes_review_to_1_0.csv`.
+
+- **Licences.** Both components are now non-commercial: the code is under
+  PolyForm Noncommercial 1.0.0 (`LICENSE-CODE.txt`, previously MIT) and the
+  data under CC BY-NC 4.0 (`LICENSE-DATA.txt`, previously CC BY 4.0).
+  `LICENSE`, `README.md` and `CITATION.cff` say so.
+- **Canary.** A benchmark canary string was added to `CANARY.txt`,
+  `README.md`, `LICENSE` and `benchmark/benchmark_metadata.json` (new key
+  `canary`). No benchmark item or result file carries it.
 
 - **Benchmark name.** The benchmark is named AirCypher-JP (v1.0), as in the
   accepted paper. Data file names keep the `aircypher_benchmark` prefix, so
@@ -38,18 +49,19 @@ is listed with its digest before and after in `provenance/changes_1_0_1.csv`.
   and its evaluator notes. No executed statement used by any reproduction step
   changed, and every audited value is unchanged; `external_audit/run_manifest.json` carries the refreshed digests
   of the two audit outputs whose explanatory text changed.
-- **Verifier.** `scripts/verify_artifact.py` checks for version 1.0.1 and
+- **Verifier.** `scripts/verify_artifact.py` checks for version 1.0, accepts `CANARY.txt`, and
   ignores version-control metadata (`.git/`, `.gitattributes`) and the two
   repository-only documents (`ACKNOWLEDGEMENTS.md`, `JAPAQ_KG_ACCESS.md`) when
   run inside a clone of the source repository. The repository's
   `.gitattributes` turns off line-ending conversion, so a clone on Windows
   keeps the bytes that `SHA256SUMS.txt` records. Every other check is unchanged.
 - The environment records in `environment/` and `ENVIRONMENT.md` are unchanged
-  from 1.0.0: no dependency or computation changed.
+  from the review copy, apart from the version label in
+  `environment/system_reference.txt`: no dependency or computation changed.
 
-## 1.0.0
+## Review copy (internal build 1.0.0)
 
-First public release. Prepared for archival deposit.
+The anonymous copy prepared for peer review. It was not publicly released.
 
 ### Contents
 

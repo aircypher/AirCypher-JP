@@ -1,5 +1,5 @@
 {
- "note": "Real identities withheld. The seven annotators are identified only by assigned pseudonymous IDs (ANN-XXXXXX); the mapping from IDs to people is held by the authors and is not part of any release. Version 1.0.0 used the role codes annotator_1..7 instead. The retained records identify an adjudicator but do not contain sufficient evidence to verify the previously claimed independent second review.",
+ "note": "Real identities withheld. The seven annotators are identified only by assigned pseudonymous IDs (ANN-XXXXXX); the mapping from IDs to people is held by the authors and is not part of any release. The review copy (internal build 1.0.0) used the role codes annotator_1..7 instead. The retained records identify an adjudicator but do not contain sufficient evidence to verify the previously claimed independent second review.",
  "annotators": [
   "ANN-W5ASZ2",
   "ANN-MWHU62",

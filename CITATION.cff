@@ -5,7 +5,7 @@ message: >-
 title: >-
   AirCypher: Reproducibility Artifact for Auditing Execution Accuracy in
   Text-to-Cypher Evaluation
-version: 1.0.1
+version: "1.0"
 type: dataset
 doi: "10.5281/zenodo.22033779"
 url: "https://doi.org/10.5281/zenodo.22033779"
@@ -33,9 +33,9 @@ keywords:
   - natural-language interfaces
   - reproducibility
 license:
-  - MIT
-  - CC-BY-4.0
-license-url: "https://creativecommons.org/licenses/by/4.0/"
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-4.0
+license-url: "https://creativecommons.org/licenses/by-nc/4.0/"
 authors:
   - family-names: Pogaku
     given-names: Arjun Chakravarthi
@@ -60,7 +60,8 @@ preferred-citation:
   notes: >-
     The paper is accepted at IEEE BigData 2026; page numbers and the paper DOI
     will be added after publication.
-    The code component of this artifact is MIT (LICENSE-CODE.txt) and
-    the data component is CC BY 4.0 (LICENSE-DATA.txt); see LICENSE for which
+    The code component of this artifact is PolyForm Noncommercial 1.0.0
+    (LICENSE-CODE.txt) and the data component is CC BY-NC 4.0
+    (LICENSE-DATA.txt); commercial use is not licensed. See LICENSE for which
     applies where. The AirCypher artifact and the JAPAQ-KG dataset are distinct
     scholarly objects with distinct identifiers.

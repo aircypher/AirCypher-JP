@@ -74,5 +74,5 @@ annotators appears only under an assigned pseudonymous ID of the form
 `ANN-XXXXXX` (listed in `annotations/annotators.json`); the adjudicator appears
 as `adjudicator`. No annotator name, institutional identifier, credential or
 contact detail is in this artifact. The mapping from IDs to people is held only
-by the authors and is not part of any release. Version 1.0.0 used the role codes
+by the authors and is not part of any release. The review copy (internal build 1.0.0) used the role codes
 `annotator_1` … `annotator_7` for the same seven people; no verdict changed.

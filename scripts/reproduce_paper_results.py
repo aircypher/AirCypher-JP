@@ -100,7 +100,7 @@ def main() -> int:
     if failures:
         print('LEVEL A REPRODUCTION FAILED at: ' + failures[0], file=sys.stderr)
         return 1
-    print('AIRCYPHER ARTIFACT 1.0.1: LEVEL A REPRODUCTION COMPLETE')
+    print('AIRCYPHER-JP ARTIFACT 1.0: LEVEL A REPRODUCTION COMPLETE')
     print('reported aggregates, audit quantities, and figure data were '
           'recomputed from frozen outputs and released evidence; JAPAQ-backed '
           'execution and comparator verdicts were not regenerated')

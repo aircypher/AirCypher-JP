@@ -1,4 +1,4 @@
-AirCypher artifact 1.0.0 — reference environment
+AirCypher-JP artifact 1.0 — reference environment
 ================================================
 
 The machine the released analysis ran on. None of this is required to

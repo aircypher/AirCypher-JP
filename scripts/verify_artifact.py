@@ -47,7 +47,7 @@ EXPECTED_TOP_FILES = [
     'README.md', 'REPRODUCE.md', 'DATA_AVAILABILITY.md', 'ENVIRONMENT.md',
     'CLAIMS_AND_EVIDENCE.md', 'CHANGELOG.md', 'CITATION.cff', 'LICENSE',
     'LICENSE-CODE.txt', 'LICENSE-DATA.txt', 'THIRD_PARTY_NOTICES.md',
-    'VERSION', 'SHA256SUMS.txt',
+    'VERSION', 'SHA256SUMS.txt', 'CANARY.txt',
 ]
 CLAIM_EVIDENCE_FILES = [
     'benchmark/aircypher_benchmark.csv',
@@ -183,10 +183,10 @@ def check_structure() -> None:
 
     version = (ROOT / 'VERSION').read_text(encoding='utf-8').strip() \
         if (ROOT / 'VERSION').is_file() else ''
-    if version != '1.0.1':
-        fail(f'VERSION reads {version!r}, expected 1.0.1')
+    if version != '1.0':
+        fail(f'VERSION reads {version!r}, expected 1.0')
     else:
-        ok('VERSION = 1.0.1')
+        ok('VERSION = 1.0')
 
 
 def check_hygiene() -> None:
@@ -324,10 +324,10 @@ def main() -> int:
 
     print()
     if problems:
-        print(f'AIRCYPHER ARTIFACT 1.0.1: VERIFICATION FAILED '
+        print(f'AIRCYPHER-JP ARTIFACT 1.0: VERIFICATION FAILED '
               f'({len(problems)} problems)', file=sys.stderr)
         return 1
-    print('AIRCYPHER ARTIFACT 1.0.1: INTEGRITY VERIFIED')
+    print('AIRCYPHER-JP ARTIFACT 1.0: INTEGRITY VERIFIED')
     return 0
 
 
