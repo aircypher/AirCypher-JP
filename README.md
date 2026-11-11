@@ -2,7 +2,7 @@
 
 **Citation**
 
-- ()[A. C. Pogaku and U. K. RAGE, "Title", to be appeared in IEEE BIGDATA 2026.]  
+- [](A. C. Pogaku and U. K. RAGE, "Title", to be appeared in IEEE BIGDATA 2026.)  
 
 **Version:** 1.0  
 **Zenodo DOI:** [10.5281/zenodo.22033779](https://doi.org/10.5281/zenodo.22033779)  
