@@ -18,7 +18,7 @@ Its private-view URL is not exposed by this artifact.
 `JAPAQ_PUBLIC_DOI_STATUS = RESERVED_PRIVATE_PEER_REVIEW`. Only the persistent
 DOI is given here; no secret or tokenized preview URL is included. Current access
 information for JAPAQ-KG is kept up to date in the AirCypher repository,
-https://github.com/arjunpogaku/AirCypher-JP.
+https://github.com/aircypher/AirCypher-JP.
 
 The AirCypher artifact and the JAPAQ-KG dataset are **distinct scholarly
 objects with distinct identifiers.** AirCypher uses DOI

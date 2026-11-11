@@ -22,7 +22,7 @@ The code is in the GitHub repository and the data in the Zenodo package. Put
 them together first (see `README.md`, Steps 1 to 3):
 
 ```bash
-git clone https://github.com/arjunpogaku/AirCypher-JP.git && cd AirCypher-JP
+git clone https://github.com/aircypher/AirCypher-JP.git && cd AirCypher-JP
 # download AirCypher-JP-Data-1.0.zip from https://doi.org/10.5281/zenodo.22033779
 python3 scripts/install_data.py AirCypher-JP-Data-1.0.zip
 ```

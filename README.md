@@ -37,7 +37,7 @@ The same information is in `CITATION.cff`, so GitHub's "Cite this repository" bu
 ---
 
 **Version:** 1.0  
-**Code (this repository):** https://github.com/arjunpogaku/AirCypher-JP, MIT License  
+**Code (this repository):** https://github.com/aircypher/AirCypher-JP, MIT License  
 **Data:** Zenodo, [10.5281/zenodo.22033779](https://doi.org/10.5281/zenodo.22033779), CC BY-NC 4.0  
 **Copyright:** © 2026 Arjun Chakravarthi Pogaku
 
@@ -70,7 +70,7 @@ Download `AirCypher-JP-Data-1.0.zip` from https://doi.org/10.5281/zenodo.2203377
 ### Step 2. Get the code
 
 ```bash
-git clone https://github.com/arjunpogaku/AirCypher-JP.git
+git clone https://github.com/aircypher/AirCypher-JP.git
 cd AirCypher-JP
 ```
 

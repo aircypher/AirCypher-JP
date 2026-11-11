@@ -6,7 +6,7 @@ title: "AirCypher-JP: code for auditing execution accuracy in Text-to-Cypher eva
 version: "1.0"
 type: software
 license: MIT
-repository-code: "https://github.com/arjunpogaku/AirCypher-JP"
+repository-code: "https://github.com/aircypher/AirCypher-JP"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.22033779"
