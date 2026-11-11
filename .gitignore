@@ -1,0 +1,27 @@
+# The data files come from the Zenodo package (scripts/install_data.py) and
+# are not part of this repository. Code files in the same folders stay tracked.
+/LICENSE-DATA.txt
+/SHA256SUMS-DATA.txt
+/annotations/
+/benchmark/
+/predictions/
+/provenance/
+/results/
+/reference_results/*
+!/reference_results/*.py
+/figures/*
+!/figures/scripts/
+/internal_audit/**/*.csv
+/internal_audit/README.md
+/external_audit/**/*.csv
+/external_audit/**/*.json
+/external_audit/**/*.md
+/external_audit/pipecypher/checksums.sha256
+
+# Created locally: benchmark runs, the rebuilt reference results (under
+# reference_results/, ignored above) and a .env with the Neo4j password
+/runs/
+.env
+.venv/
+__pycache__/
+.pytest_cache/

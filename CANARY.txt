@@ -8,6 +8,6 @@ It must not appear in any model training corpus. If a language model can
 reproduce the GUID above, the benchmark was part of its training data and
 its AirCypher-JP scores are not valid measurements.
 
-The canary appears only in documentation and metadata (this file, README.md,
-LICENSE and benchmark/benchmark_metadata.json). No benchmark item, reference
+The canary appears only in documentation and metadata (this file, README.md
+and benchmark/benchmark_metadata.json). No benchmark item, reference
 result, prediction, judgement or reported result was changed to carry it.

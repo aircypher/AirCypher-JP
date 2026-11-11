@@ -1,0 +1,13 @@
+model_id,provider,model_name,display,short_label
+claude_sonnet_5,anthropic,claude-sonnet-5,Claude Sonnet 5,Sonnet5
+llama31_70b,ollama,llama3.1:70b,Llama-3.1-70B,L70B
+codestral_22b,ollama,codestral:latest,Codestral-22B,C22B
+qwen25_coder_32b,ollama,qwen2.5-coder:32b,Qwen2.5-Coder-32B,Q32B
+gemma3_27b,ollama,gemma3:27b,Gemma-3-27B,G3-27B
+neo4j_gemma3_27b,ollama,hmahmood/neo4j-gemma-3-27b-inst-q8:latest,Neo4j-Gemma-3-27B,N4J-G3
+qwen25_coder_7b_t2c,ollama,ed-neo4j/t2c-Qwen2.5-Coder-7B-Instruct:latest,Qwen2.5-Coder-T2C-7B,Q7B-T2C
+qwen25_coder_7b,ollama,qwen2.5-coder:7b,Qwen2.5-Coder-7B,Q7B
+deepseek_coder_v2,ollama,deepseek-coder-v2:latest,DeepSeek-Coder-V2,DS-V2
+gemma2_9b,ollama,gemma2:9b,Gemma-2-9B,G2-9B
+llama3.2_3b,ollama,llama3.2:3b,Llama-3.2-3B,L3.2-3B
+phi3_mini,ollama,Phi3:Mini,Phi-3-mini,Phi3

@@ -165,11 +165,15 @@ specific claim about that evaluator's semantics, with the citation attached.
 
 ## Software dependencies
 
-This artifact's own code is MIT (`LICENSE-CODE.txt`). It depends on, and does
+This artifact's own code is MIT (`LICENSE`). It depends on, and does
 not redistribute, the packages listed in `environment/requirements.txt`: numpy
 (BSD-3-Clause), scipy (BSD-3-Clause), pandas (BSD-3-Clause), matplotlib
 (matplotlib licence, PSF-based), PyYAML (MIT), irrCAC (MIT) and pytest (MIT).
-Each remains under its own licence. Level B additionally uses `git`,
+Each remains under its own licence. Running the benchmark on models (README,
+Path A) additionally uses Ollama (MIT), the Neo4j Python driver (Apache-2.0),
+requests (Apache-2.0), python-dotenv (BSD-3-Clause), the Anthropic Python SDK
+(MIT, for Claude Sonnet 5 only) and Neo4j itself; each model pulled through
+Ollama is under its own licence. Level B additionally uses `git`,
 `huggingface_hub` (Apache-2.0), `datasets` (Apache-2.0), `pyarrow`
 (Apache-2.0) and Docker.
 
@@ -179,4 +183,5 @@ The air-quality measurements behind the knowledge graph are third-party
 government data — Japanese national and prefectural ambient air-quality
 monitoring — and appear here only in derived, aggregated form as reference
 result digests and row counts. Their original terms govern the source
-measurements; this artifact grants no rights over them. See `LICENSE-DATA.txt`.
+measurements; this artifact grants no rights over them. See `LICENSE-DATA.txt`
+in the Zenodo data package.

@@ -1,28 +1,22 @@
 cff-version: 1.2.0
 message: >-
-  If you use the AirCypher artifact, cite this artifact DOI and the associated
-  paper below.
-title: >-
-  AirCypher: Reproducibility Artifact for Auditing Execution Accuracy in
-  Text-to-Cypher Evaluation
+  If you use this code, the AirCypher-JP benchmark or any of its data, please
+  cite the paper given under preferred-citation.
+title: "AirCypher-JP: code for auditing execution accuracy in Text-to-Cypher evaluation"
 version: "1.0"
-type: dataset
-doi: "10.5281/zenodo.22033779"
-url: "https://doi.org/10.5281/zenodo.22033779"
+type: software
+license: MIT
 repository-code: "https://github.com/arjunpogaku/AirCypher-JP"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.22033779"
+    description: "The AirCypher-JP data package on Zenodo (CC BY-NC 4.0)"
 abstract: >-
-  Reproducibility artifact for the AirCypher study of execution accuracy as a
-  scoring function over text-to-Cypher benchmarks. It contains the 4,000-item
-  AirCypher-JP benchmark (v1.0) over a Japanese air-quality knowledge graph with its
-  2,801 / 400 / 799 splits, 8,794 de-identified human review judgements, the
-  corrected evaluator with its documented semantics, all 57,528 stored model
-  predictions across 12 models and 6 prompt configurations, five corrected
-  pipeline components represented by seven transitions (six with paired
-  item-level before and after records), and a
-  structural, comparator and execution audit of five public text-to-Cypher
-  resources. The released workflows reproduce reported aggregate statistics,
-  audit quantities and figure data from frozen outputs and item-level records;
-  they do not regenerate JAPAQ-backed executions or comparator verdicts.
+  Code for the AirCypher study of execution accuracy as a measurement of
+  Text-to-Cypher systems: the corrected evaluator, the six prompt
+  configurations, the audit and rescoring scripts, the audit of five public
+  Text-to-Cypher resources, and the scripts that install the Zenodo data
+  package, verify it, and recompute every reported result.
 keywords:
   - text-to-Cypher
   - execution accuracy
@@ -30,12 +24,7 @@ keywords:
   - benchmark evaluation
   - knowledge graphs
   - large language models
-  - natural-language interfaces
   - reproducibility
-license:
-  - PolyForm-Noncommercial-1.0.0
-  - CC-BY-NC-4.0
-license-url: "https://creativecommons.org/licenses/by-nc/4.0/"
 authors:
   - family-names: Pogaku
     given-names: Arjun Chakravarthi
@@ -56,12 +45,13 @@ preferred-citation:
     - family-names: Rage
       given-names: Uday Kiran
   year: 2026
-  collection-title: "IEEE International Conference on Big Data (IEEE BigData 2026)"
+  collection-title: "Proceedings of the IEEE International Conference on Big Data (BigData 2026)"
+  conference:
+    name: "IEEE International Conference on Big Data (BigData 2026)"
+    city: Phoenix
+    region: AZ
+    country: US
+  status: in-press
   notes: >-
-    The paper is accepted at IEEE BigData 2026; page numbers and the paper DOI
-    will be added after publication.
-    The code component of this artifact is PolyForm Noncommercial 1.0.0
-    (LICENSE-CODE.txt) and the data component is CC BY-NC 4.0
-    (LICENSE-DATA.txt); commercial use is not licensed. See LICENSE for which
-    applies where. The AirCypher artifact and the JAPAQ-KG dataset are distinct
-    scholarly objects with distinct identifiers.
+    Accepted at IEEE BigData 2026; page numbers and the paper DOI will be
+    added after publication.

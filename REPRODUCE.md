@@ -18,6 +18,17 @@ database, any GPU, or any network access.
 
 ### Setup
 
+The code is in the GitHub repository and the data in the Zenodo package. Put
+them together first (see `README.md`, Steps 1 to 3):
+
+```bash
+git clone https://github.com/arjunpogaku/AirCypher-JP.git && cd AirCypher-JP
+# download AirCypher-JP-Data-1.0.zip from https://doi.org/10.5281/zenodo.22033779
+python3 scripts/install_data.py AirCypher-JP-Data-1.0.zip
+```
+
+Then:
+
 ```bash
 python3 -m venv .venv
 . .venv/bin/activate                     # Windows: .venv\Scripts\activate
@@ -85,9 +96,13 @@ The figure data tables are still written and still verified.
 
 ### Expected runtime and footprint
 
-About 6-12 minutes on a modern laptop. Step 3 dominates: it re-extracts from
+18 seconds on our server; a laptop is slower. Step 3 dominates: it re-extracts from
 57,528 stored model outputs. Peak memory stays under about 2 GB; no step loads
 all predictions at once. Nothing is written outside the artifact.
+
+Step 8 redraws the figures, so a later run of `verify_artifact.py` reports the
+eight rendered figure files as changed. Restore them with
+`python3 scripts/install_data.py --force AirCypher-JP-Data-1.0.zip`.
 
 ---
 
@@ -164,6 +179,13 @@ not transfer to it.
 ## Level C — optional model inference regeneration
 
 **NOT REQUIRED TO REPRODUCE THE PAPER'S REPORTED RESULTS.**
+
+The step-by-step commands are in `README.md`, Path A: `scripts/setup_environment.sh`
+(Python, Ollama, models), `scripts/build_reference_cache.py` (reference results
+from JAPAQ-KG, checked against `reference_results/manifest.csv`),
+`scripts/run_benchmark.py` (any Ollama models, or Claude Sonnet 5) and
+`scripts/analyze_results.py` (the paper's model tables for the new run). This
+section records how the paper's own predictions were produced.
 
 Reported score aggregates come from the frozen predictions in `predictions/`;
 paired audit quantities also use released item-level before/after records.
